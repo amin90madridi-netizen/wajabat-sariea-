@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>واجبات سريعة | طلب وجبات</title>
+<style>
+:root{--red:#d92332;--dark:#171717;--gold:#ffc247;--cream:#fff8ef}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--cream);color:#222}
+header{background:var(--dark);color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-size:1.5rem;font-weight:bold;color:var(--gold)}nav a{color:white;text-decoration:none;margin:0 10px}
+.hero{padding:55px 5%;background:linear-gradient(120deg,#202020,#3b1719);color:white;text-align:center}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);margin:0 0 12px}.hero p{font-size:1.1rem;color:#eee}
+.btn{display:inline-block;background:var(--red);color:white;padding:13px 22px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:12px}
+section{padding:35px 5%}h2{text-align:center;margin-top:0}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;border-radius:16px;padding:20px;box-shadow:0 5px 18px #00000012;text-align:center;border:1px solid #eee}
+.food{font-size:3.5rem}.card h3{margin:8px 0}.price{color:var(--red);font-size:1.2rem;font-weight:bold}
+.order{background:#fff0d7;text-align:center;border-radius:18px;margin:0 5% 35px;padding:28px}
+footer{background:var(--dark);color:#eee;text-align:center;padding:22px}
+.small{font-size:.9rem;color:#666}
+</style>
+</head>
+<body>
+<header><div class="logo">🍔 واجبات سريعة</div><nav><a href="#menu">قائمة الطعام</a><a href="#order">اطلب الآن</a></nav></header>
+<div class="hero"><h1>وجبتك المفضلة… بسرعة!</h1><p>طعم لذيذ وخدمة سهلة — اختر وجبتك واطلب مباشرة عبر واتساب.</p><a class="btn" href="#menu">اكتشف قائمة الطعام</a></div>
+<section id="menu"><h2>🍟 قائمة الطعام</h2><div class="menu">
+<div class="card"><div class="food">🍔</div><h3>برغر</h3><p>برغر شهي مع إضافات لذيذة</p><div class="price">ابتداءً من 500 دج</div></div>
+<div class="card"><div class="food">🍕</div><h3>بيتزا</h3><p>بيتزا ساخنة بالجبن</p><div class="price">ابتداءً من 700 دج</div></div>
+<div class="card"><div class="food">🌭</div><h3>هوت دوغ</h3><p>وجبة خفيفة وسريعة</p><div class="price">ابتداءً من 350 دج</div></div>
+<div class="card"><div class="food">🍟</div><h3>بطاطا مقلية</h3><p>مقرمشة ولذيذة</p><div class="price">ابتداءً من 250 دج</div></div>
+</div><p class="small" style="text-align:center">الأسعار المعروضة أمثلة قابلة للتعديل.</p></section>
+<div class="order" id="order"><h2>📲 اطلب وجبتك الآن</h2><p>اضغط على الزر للتواصل مع المطعم عبر واتساب.</p><a class="btn" href="https://wa.me/213774535244?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%88%D8%AC%D8%A8%D8%A9" target="_blank" rel="noopener">اطلب عبر واتساب</a></div>
+<footer><strong>واجبات سريعة</strong><p>للطلبات والاستفسارات: 0774 535 244</p><p>© جميع الحقوق محفوظة</p></footer>
+</body></html>
